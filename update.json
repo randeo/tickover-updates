@@ -1,8 +1,8 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "needs": "1.1.1",
- "size": 2532021,
- "sha256": "2b9dd0a417927338b85b3087038d65ba908223fa3e6847bce6e0df6a395e59bd",
- "notes": "Keep your garage in a folder you choose, such as OneDrive, to share it between computers. Reset to default brings it back.",
- "sig": "DqZViiVfkJA7vNF5B+NA8Mw6JbPCr6yKLe6tFThYXyqVKoRryJkZtB5FReFegVzxt1sbLtjQfjQ1eq9naqR4Dw=="
+ "size": 2532061,
+ "sha256": "d38d74136f422ff9e2d7a96795652c08bb54af0cba8294099846699ff1e3ef3c",
+ "notes": "A Try again button when your garage is open on another computer.",
+ "sig": "Jw8bqz1POoHFlWAoD0bPjXCd+dpo98RwX6IEba2b0cF63B2dra3kyg+5gt6GVXgSAlk84vlF1x8rOH7d2HfYDQ=="
 }

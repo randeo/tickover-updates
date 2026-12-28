@@ -1,0 +1,8 @@
+{
+ "version": "1.1.1",
+ "needs": "1.1.1",
+ "size": 2369076,
+ "sha256": "8c4326947cb4b6b1b4a11733490951866e8fccc0854231b4e903ed8a47ee4164",
+ "notes": "Automatic updates, and clearer steps for connecting Claude.",
+ "sig": "5JpIwLj5em1Of6WVQISyr3QzZ4R/ZOEqX3m+as5eUPJ1SU+d9HAVwTvdW5v6C4BUPAIbrSJulzaLz4g6Nf3TBA=="
+}

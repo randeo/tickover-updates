@@ -1,8 +1,8 @@
 {
- "version": "1.1.3",
+ "version": "1.2.0",
  "needs": "1.1.1",
- "size": 2526014,
- "sha256": "9ffa021b1c18bff29676ac870333b390c264b3a5cffb5815726f80aa55e90686",
- "notes": "Every published standard fault code explained (about 9,300), plus published codes for eleven makers.",
- "sig": "VTHs+FyoA1ayjQMB67ymCmdZktaws/q/OMCWeXIZSzSSm3WubgxmwV/HxoxQkYFPl0wIOBxq8OMO9NOOeGWKDQ=="
+ "size": 2532021,
+ "sha256": "2b9dd0a417927338b85b3087038d65ba908223fa3e6847bce6e0df6a395e59bd",
+ "notes": "Keep your garage in a folder you choose, such as OneDrive, to share it between computers. Reset to default brings it back.",
+ "sig": "DqZViiVfkJA7vNF5B+NA8Mw6JbPCr6yKLe6tFThYXyqVKoRryJkZtB5FReFegVzxt1sbLtjQfjQ1eq9naqR4Dw=="
 }

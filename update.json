@@ -1,8 +1,8 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "needs": "1.1.1",
- "size": 2532061,
- "sha256": "d38d74136f422ff9e2d7a96795652c08bb54af0cba8294099846699ff1e3ef3c",
- "notes": "A Try again button when your garage is open on another computer.",
- "sig": "Jw8bqz1POoHFlWAoD0bPjXCd+dpo98RwX6IEba2b0cF63B2dra3kyg+5gt6GVXgSAlk84vlF1x8rOH7d2HfYDQ=="
+ "size": 2532955,
+ "sha256": "e3f7917e9c3e01f49279e85a4ac1b81fbf79dec8ce0217168bd2eefc8d374a96",
+ "notes": "Bring the cars kept on this computer into a shared garage, from Settings.",
+ "sig": "xGret4wlgOQ6dtKtKGoQF0oKrD9jL37B1+dyNm1xxcYMmaNysReSwFX7T9L/7nwGMKgheM9RQsWJMr5Dwn3+Cw=="
 }

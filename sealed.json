@@ -1,8 +1,8 @@
 {
- "version": "1.3.4",
+ "version": "1.3.5",
  "needs": "1.3.0",
- "size": 2576686,
- "sha256": "c66b560ba0accb205537be315f121164939d6650bb6fd85fe021bdde2e2e7901",
- "notes": "Fixes a stray word in the side bar and settles sync copies.",
- "sig": "XkoMPzw9wCVyHPHtN3OBqqzHs+OeUjob23zqeFEfYcQ0VhhvgbXhSNclXSpq/Ygp+lPVy8h3M+p6ScHqyMMdBQ=="
+ "size": 2577004,
+ "sha256": "dfa55ce5d17c1b1996a148e9646a804fcd7950abd1097dea8962e88b30a79ec9",
+ "notes": "Full screen for the 3D model, sync copies settled, stray word removed.",
+ "sig": "RxChYKYqMaP+i1ip2sI8waVKK25FK8shKa2OviqwR+0o68TBpztO9BJVa10+cFFDqh0JOXY+29fo+o/ZNHmHBA=="
 }

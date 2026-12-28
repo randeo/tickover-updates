@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "needs": "1.1.1",
- "size": 2369076,
- "sha256": "8c4326947cb4b6b1b4a11733490951866e8fccc0854231b4e903ed8a47ee4164",
- "notes": "Automatic updates, and clearer steps for connecting Claude.",
- "sig": "5JpIwLj5em1Of6WVQISyr3QzZ4R/ZOEqX3m+as5eUPJ1SU+d9HAVwTvdW5v6C4BUPAIbrSJulzaLz4g6Nf3TBA=="
+ "size": 2387456,
+ "sha256": "59fa3114f727a76756668534925348e1ebcae8d01d01907dcbf2ea92bf56e7b8",
+ "notes": "Whole-car scan for any make, about 520 standard fault codes explained, and the maker read from the VIN.",
+ "sig": "5ZZajzh/b9N6Q38vgPVcvBB2wcftMOU2FL76HElABQSuaCCrurTNkLpsfM5PtVluyrz124BivWLdqMz/+PLiAg=="
 }

@@ -1,0 +1,8 @@
+{
+ "version": "1.3.0",
+ "needs": "1.3.0",
+ "size": 2539264,
+ "sha256": "a4d27f2c8a78149bb998f73811edd968e6dfcc1d3058c8a72aa4daf38fa0acb1",
+ "notes": "Updates are now sealed.",
+ "sig": "KBFsfmsuwsrocWzdaX2lQlXpu60lO8CusVJSKVP69fI95dEHjyABGJFwF3X1yQPnkifk/5m5sOcA9N/RCXGMDQ=="
+}

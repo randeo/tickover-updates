@@ -1,8 +1,8 @@
 {
- "version": "1.3.5",
+ "version": "1.3.6",
  "needs": "1.3.0",
- "size": 2577004,
- "sha256": "dfa55ce5d17c1b1996a148e9646a804fcd7950abd1097dea8962e88b30a79ec9",
- "notes": "Full screen for the 3D model, sync copies settled, stray word removed.",
- "sig": "RxChYKYqMaP+i1ip2sI8waVKK25FK8shKa2OviqwR+0o68TBpztO9BJVa10+cFFDqh0JOXY+29fo+o/ZNHmHBA=="
+ "size": 2578429,
+ "sha256": "a0f92f81fa791b7b4398aa352158511f06303e6e3d5e2047c0383ab8c7dae4e8",
+ "notes": "3D model: two fingers on a trackpad turn the car, pinch zooms.",
+ "sig": "kMJ3rXX+RIX4Xn9Aw+rhanvKihY6M4Pwb9RvML51cFdsPthuCPJfiRGrmlETd6jgZZlhHiCL1tRKR91JKXkIAQ=="
 }

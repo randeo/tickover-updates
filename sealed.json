@@ -1,8 +1,8 @@
 {
- "version": "1.4.0",
+ "version": "1.4.1",
  "needs": "1.3.0",
- "size": 2603791,
- "sha256": "495250ecf018da6b027bd319e6a3d816783cc37321e6c7677e3da17bf22de2e2",
- "notes": "New connected view: dials, worked-out figures, charts with scales and every reading the car gives.",
- "sig": "TCjW3fuqsUSZUx+Fd8fDEseFORYTBtKwtZ+5qnXXLbq8kJgs81T9QL1BIC13W4SJpanEuBZhXUjxG48UzPu5Aw=="
+ "size": 2611282,
+ "sha256": "96b36b3f2da2e3037470f3ea2625c0c9af2487acb154fe2eeb7cd1e9ec1053c6",
+ "notes": "Live VW engine measurements, drives record themselves, live readings on the 3D model.",
+ "sig": "jt2xGGWZPsMm3AlXlOk93tq+kBN9Kk7i4yIbbeaRwBP/YVH5eBZXn44bNFszHDpSaSCiEBmvLWIEvB5T1o1GDw=="
 }
